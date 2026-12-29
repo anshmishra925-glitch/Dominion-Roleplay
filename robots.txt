@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://anshmishra925-glitch.github.io/Dominion-Roleplay/sitemap.xml
